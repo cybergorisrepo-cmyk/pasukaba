@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pasukaba · Free passport and ID photos at home</title>
+<meta name="description" content="Pasukaba is a free, open-source passport and ID photo maker for Windows, Mac and Linux. No subscription, no upload, no watermark. Print at home or at any photo counter.">
+<link rel="icon" href="img/icon.png">
+<style>
+  :root { --amber:#2f7fd6; --ink:#2b2160; --paper:#f5f9ff; --card:#fff; --line:#d7e6f7; --soft:#e8f1fc; --ok:#1f8a4c; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif; color:var(--ink); background:var(--paper); line-height:1.5; }
+  a { color:var(--amber); }
+  .wrap { max-width:980px; margin:0 auto; padding:0 20px; }
+  header { padding:48px 0 24px; text-align:center; }
+  header img { width:96px; height:96px; }
+  h1 { font-size:42px; margin:8px 0 4px; color:var(--amber); letter-spacing:-.5px; }
+  .tag { font-size:20px; margin:0 0 6px; }
+  .promise { font-size:14px; opacity:.8; }
+  .big { display:inline-flex; flex-direction:column; align-items:center; gap:2px; background:var(--amber); color:#fff; text-decoration:none;
+         padding:16px 36px; border-radius:18px; font-size:22px; font-weight:700; margin:26px 0 8px; box-shadow:0 6px 18px rgba(47,127,214,.3); }
+  .big small { font-size:13px; font-weight:400; opacity:.95; }
+  .others { font-size:15px; }
+  .others a { margin:0 8px; }
+  .shots { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:30px 0; }
+  .shots figure { margin:0; background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+  .shots img { width:100%; display:block; }
+  .shots figcaption { padding:8px 14px 14px; font-size:15px; }
+  .feat-ic { font-size:44px; text-align:center; padding:16px 0 4px; background:var(--soft); }
+  h2 { font-size:26px; margin:40px 0 10px; }
+  .guide { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px 22px; margin:14px 0; }
+  .guide h3 { margin:0 0 4px; font-size:20px; }
+  .why { font-size:14px; opacity:.85; margin:0 0 12px; }
+  .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+  .step { background:var(--soft); border-radius:14px; padding:12px; }
+  .num { display:inline-block; width:26px; height:26px; border-radius:50%; background:var(--amber); color:#fff; text-align:center; font-weight:700; line-height:26px; margin-right:6px; }
+  /* Simple drawings of what you'll see (not real screenshots). */
+  .mock { background:#fff; border:1px solid #d8d2c4; border-radius:8px; margin-top:10px; padding:10px; font-size:13px; min-height:96px; }
+  .mock.blue { background:#1f4e8c; color:#fff; border:none; }
+  .mock .t { font-weight:700; margin-bottom:4px; }
+  .mock .lnk { text-decoration:underline; }
+  .mock .btn { display:inline-block; border:1px solid #888; border-radius:4px; padding:2px 10px; margin-top:8px; background:#f2f2f2; color:#222; }
+  .mock .btn.hi { outline:3px solid var(--amber); }
+  .mock .hi { outline:3px solid var(--amber); outline-offset:2px; border-radius:3px; }
+  .feat { columns:2; padding-left:18px; }
+  .feat li { margin:4px 0; break-inside:avoid; }
+  footer { margin:50px 0 30px; font-size:13px; opacity:.85; text-align:center; }
+  code { background:var(--soft); padding:1px 5px; border-radius:4px; }
+  @media (max-width:760px) { .shots, .steps { grid-template-columns:1fr; } .feat { columns:1; } h1 { font-size:34px; } }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#ede8ff; --paper:#15131f; --card:#221f30; --line:#3a3550; --soft:#2a2640; }
+    .mock { color:#222; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <img src="img/icon.png" alt="Pasukaba hippo icon">
+  <h1>Pasukaba</h1>
+  <p class="tag">Passport and ID photos at home. Free, forever.</p>
+  <p class="promise">No subscription · no upload · no watermark · no ads · works offline · free and open source</p>
+  <a id="dl" class="big" href="https://github.com/cybergorisrepo-cmyk/pasukaba/releases/latest">
+    <span id="dl-text">Download Pasukaba</span><small id="dl-sub">Windows · Mac · Linux</small>
+  </a>
+  <div class="others">Other computers:
+    <a href="https://github.com/cybergorisrepo-cmyk/pasukaba/releases/latest/download/Pasukaba-Windows.exe">Windows</a>
+    <a href="https://github.com/cybergorisrepo-cmyk/pasukaba/releases/latest/download/Pasukaba-Mac.dmg">Mac</a>
+    <a href="https://github.com/cybergorisrepo-cmyk/pasukaba/releases/latest/download/Pasukaba-Linux.AppImage">Linux</a>
+    · Android: coming to Google Play
+  </div>
+</header>
+
+<div class="shots">
+  <figure><div class="feat-ic">📷</div><figcaption><b>1. Open a photo.</b> Taken against a plain wall with any phone. Pasukaba finds the head for you.</figcaption></figure>
+  <figure><div class="feat-ic">✅</div><figcaption><b>2. Check it.</b> Right head size, plus a friendly checklist for shadows, tilt, blur and background.</figcaption></figure>
+  <figure><div class="feat-ic">🖨️</div><figcaption><b>3. Print or upload.</b> A 4 × 6 sheet for any photo counter, a home-printer page, or a digital photo for online forms.</figcaption></figure>
+</div>
+
+<h2>Opening it the first time</h2>
+<p>Pasukaba is new and made by a small company, so your computer asks "are you sure?" the first time. That's normal. It only happens once.</p>
+
+<div class="guide" id="g-win">
+  <h3>Windows</h3>
+  <p class="why">Your browser may say the file "isn't commonly downloaded": choose <b>Keep</b>. Then:</p>
+  <div class="steps">
+    <div class="step"><span class="num">1</span>Double-click <b>Pasukaba-Windows.exe</b>. A blue box says Windows protected your PC.
+      <div class="mock blue"><div class="t">Windows protected your PC</div>Windows SmartScreen prevented an unrecognized app from starting.<br><span class="lnk hi">More info</span></div></div>
+    <div class="step"><span class="num">2</span>Click <b>More info</b>, then <b>Run anyway</b>.
+      <div class="mock blue"><div class="t">Windows protected your PC</div>App: Pasukaba-Windows.exe<br>Publisher: Unknown publisher<br><span class="btn hi">Run anyway</span> <span class="btn">Don't run</span></div></div>
+    <div class="step"><span class="num">3</span>Done. Pasukaba opens. Tip: move the file to your Desktop or Documents first, so it's easy to find.
+      <div class="mock"><div class="t">Pasukaba</div>Passport and ID photos at home ✓</div></div>
+  </div>
+</div>
+
+<div class="guide" id="g-mac">
+  <h3>Mac</h3>
+  <p class="why">Works on Apple Silicon and Intel Macs, macOS 11 or newer.</p>
+  <div class="steps">
+    <div class="step"><span class="num">1</span>Open <b>Pasukaba-Mac.dmg</b> and drag Pasukaba into <b>Applications</b>.
+      <div class="mock"><div class="t">Pasukaba</div>[Pasukaba] &nbsp;→&nbsp; <span class="hi">[Applications]</span></div></div>
+    <div class="step"><span class="num">2</span>Open Pasukaba from Applications. If the Mac says it can't verify the app, click <b>Done</b>.
+      <div class="mock"><div class="t">"Pasukaba" Not Opened</div>Apple could not verify "Pasukaba" is free of malware…<br><span class="btn hi">Done</span> <span class="btn">Move to Trash</span></div></div>
+    <div class="step"><span class="num">3</span>Open <b>System Settings → Privacy &amp; Security</b>, scroll down, click <b>Open Anyway</b>, then confirm.
+      <div class="mock"><div class="t">Privacy &amp; Security</div>"Pasukaba" was blocked to protect your Mac.<br><span class="btn hi">Open Anyway</span></div></div>
+  </div>
+  <p class="why" style="margin-top:12px">On macOS 14 or older you can instead right-click (Control-click) Pasukaba in Applications, choose <b>Open</b>, then <b>Open</b> again.</p>
+</div>
+
+<div class="guide" id="g-linux">
+  <h3>Linux</h3>
+  <div class="steps">
+    <div class="step"><span class="num">1</span>Download <b>Pasukaba-Linux.AppImage</b>.</div>
+    <div class="step"><span class="num">2</span>Right-click it → <b>Properties</b> → turn on <b>Allow executing as program</b>. (Or run <code>chmod +x Pasukaba-Linux.AppImage</code>.)</div>
+    <div class="step"><span class="num">3</span>Double-click it. If nothing happens on Ubuntu, install FUSE once: <code>sudo apt install libfuse2t64</code> (22.04: <code>libfuse2</code>).</div>
+  </div>
+</div>
+
+<h2>What it does</h2>
+<p>New to it? The <a href="https://github.com/cybergorisrepo-cmyk/pasukaba/blob/main/docs/GUIDE.md">quick guide</a> shows how to take a good photo and print it, one minute each.</p>
+<ul class="feat">
+  <li>U.S. passport and visa, Canada, UK, EU / Schengen, Australia, Japan, China visa, plus 35 × 45 mm and 2 × 2 in ID sizes</li>
+  <li>Finds the face and sizes the head for you; drag two dots to fine-tune</li>
+  <li>Checks: head cut off, too small, tilted, background, shadows, blur, photo older than 6 months</li>
+  <li>Never edits your face or background. Many agencies reject edited photos.</li>
+  <li>Print sheets: 4 × 6 in, 10 × 15 cm, 5 × 7 in, Letter, A4 (PDF or JPEG)</li>
+  <li>A ruler on every sheet so you can check it printed at 100%</li>
+  <li>Digital photo for online forms (size and file-size limits handled)</li>
+  <li>Link to each country's official photo rules</li>
+  <li>Dark mode, keyboard shortcuts, 5 languages</li>
+  <li>Your photos stay on your computer. Nothing is uploaded.</li>
+</ul>
+<p class="why">Pasukaba helps you meet the published size rules, but the agency that gets your photo decides if it is accepted. Always check the official rules for your document.</p>
+
+<footer>
+  Pasukaba is free and open source under the Apache License 2.0. Source code:
+  <a href="https://github.com/cybergorisrepo-cmyk/pasukaba">github.com/cybergorisrepo-cmyk/pasukaba</a><br>
+  © 2026 KoolHippo LLC · More free tools: <a href="https://koolhippo.com/open-source">koolhippo.com/open-source</a> · Feedback: <a href="https://github.com/cybergorisrepo-cmyk/pasukaba/issues/new/choose">report a problem or share an idea</a> or email <a href="mailto:koolhippollc@gmail.com">koolhippollc@gmail.com</a><br>
+  Pasukaba is not made by, or affiliated with, any government agency.
+  Windows is a trademark of Microsoft; Mac and macOS are trademarks of Apple Inc.
+</footer>
+</div>
+<script>
+  // Point the big button at the right file for this computer.
+  (function () {
+    var base = "https://github.com/cybergorisrepo-cmyk/pasukaba/releases/latest/download/";
+    var ua = navigator.userAgent || "";
+    var p = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
+    var os = /Android|iPhone|iPad/i.test(ua) ? "phone" : /Win/i.test(p + ua) ? "win" : /Mac/i.test(p + ua) ? "mac" : /Linux|X11/i.test(p + ua) ? "linux" : "";
+    var map = { win: ["Pasukaba-Windows.exe", "Download for Windows", "Windows 10 and 11 · one file, no install"],
+                mac: ["Pasukaba-Mac.dmg", "Download for Mac", "Apple Silicon and Intel · macOS 11+"],
+                linux: ["Pasukaba-Linux.AppImage", "Download for Linux", "One file · x86-64"] };
+    var a = document.getElementById("dl");
+    if (map[os]) {
+      a.href = base + map[os][0];
+      document.getElementById("dl-text").textContent = map[os][1];
+      document.getElementById("dl-sub").textContent = map[os][2];
+      var g = document.getElementById("g-" + os);
+      if (g) g.parentNode.insertBefore(g, document.getElementById("g-win"));
+    } else if (os === "phone") {
+      document.getElementById("dl-sub").textContent = "For computers. The Android app is coming to Google Play.";
+    }
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Pasukaba
+Comment=Free passport and ID photos at home, by KoolHippo LLC
+Exec=Pasukaba %f
+Icon=pasukaba
+Terminal=false
+StartupNotify=true
+StartupWMClass=Pasukaba
+Categories=Graphics;Photography;
+MimeType=image/jpeg;image/png;

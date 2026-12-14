@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key><string>Pasukaba</string>
+  <key>CFBundleDisplayName</key><string>Pasukaba</string>
+  <key>CFBundleIdentifier</key><string>com.koolhippo.pasukaba</string>
+  <key>CFBundleExecutable</key><string>Pasukaba</string>
+  <key>CFBundleIconFile</key><string>Pasukaba</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>VERSION</string>
+  <key>CFBundleVersion</key><string>VERSION</string>
+  <key>LSMinimumSystemVersion</key><string>11.0</string>
+  <key>LSApplicationCategoryType</key><string>public.app-category.photography</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSHumanReadableCopyright</key><string>© 2026 KoolHippo LLC. Apache License 2.0.</string>
+  <key>CFBundleDevelopmentRegion</key><string>en</string>
+  <key>CFBundleLocalizations</key>
+  <array><string>en</string><string>es</string><string>fr</string><string>pt</string><string>de</string></array>
+</dict>
+</plist>

@@ -1,0 +1,20 @@
+[package]
+name = "pasukaba-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Pasukaba core: passport and ID photo sizes, face finding, cropping, checks, print sheets"
+
+[features]
+default = ["detect"]
+detect = ["dep:rustface"]
+
+[dependencies]
+ab_glyph = "0.2.33"
+image = { version = "0.25.10", default-features = false, features = ["png", "jpeg", "gif", "bmp", "webp", "tiff"] }
+rustface = { version = "0.1.7", optional = true }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+kamadak-exif = "0.6.2"
