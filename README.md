@@ -102,3 +102,9 @@ names "KoolHippo" and "Pasukaba" and the hippo artwork are not covered by the
 license ([BRAND-NOTICE.md](BRAND-NOTICE.md)).
 
 Pasukaba is not made by, or affiliated with, any government agency.
+
+**Disclaimer:** Pasukaba is provided "as is", without warranty of any kind, as
+the license explains. It helps you meet published photo size rules, but the
+agency that receives your photo decides whether it is accepted. KoolHippo LLC
+is not responsible for rejected photos, fees or delays. Always check the
+official rules for your document.
