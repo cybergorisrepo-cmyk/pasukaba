@@ -1,8 +1,11 @@
 # Changelog
 
-## 0.1.0 (2026-12-14)
+## 0.1.0 (2026-12-15)
 
-First version, for Windows, Mac, Linux and Android.
+First public release, for Windows 10 and 11. Android, Mac and Linux come later.
+Download page with one big Windows button and picture steps for the first open.
+Release builds are read-only except the publish step, actions are pinned, and
+Dependabot keeps libraries up to date.
 
 - 10 photo sizes: U.S. passport and visa, Canada, UK, EU / Schengen,
   Australia, Japan, China visa, 35 × 45 mm ID, 2 × 2 in ID.
