@@ -21,8 +21,9 @@ Short version: **your photos never leave your device.**
   koolhippollc@gmail.com. Nothing is sent unless you press Send.
 - Links to official photo rules open in your web browser only when you click
   them.
-- Face finding makes no face template, faceprint or other biometric record, and
-  nothing about your face is saved or sent anywhere (not to us, not to anyone).
+- Face finding only locates the face to size the photo. It does not create a
+  faceprint or face template that could identify you, and nothing about your
+  face is saved or sent anywhere (not to us, not to anyone).
 - If you email us, we only see what you send, use it to answer you and improve
   Pasukaba, never add you to a list, and delete it within 12 months.
 - Pasukaba is not directed at children under 13 and collects nothing from
