@@ -5,14 +5,22 @@
 **Passport and ID photos at home. Free, forever.**
 
 Pasukaba (パスカバ, "passport hippo") is a free, open-source passport and ID
-photo maker for **Windows, Mac, Linux and Android**. Take a photo against a
+photo maker for **Windows** (Android, Mac and Linux come later). Take a photo against a
 plain light wall, open it in Pasukaba, and get a correctly sized photo plus a
 print sheet for home or any photo counter.
 
 No subscription · no upload · no watermark · no ads · works offline.
 
-**Download:** <https://cybergorisrepo-cmyk.github.io/pasukaba/> (one file for
-Windows, Mac or Linux; the page shows how to open it the first time).
+## Download (Windows)
+
+### **[⬇ Download Pasukaba for Windows](https://github.com/cybergorisrepo-cmyk/pasukaba/releases/latest/download/Pasukaba-Windows.exe)**
+
+Free, Windows 10 and 11, one file with nothing to install. Double-click
+**Pasukaba-Windows.exe**. The first time, Windows may say "Windows protected
+your PC": click **More info**, then **Run anyway**
+([pictures of each step](https://cybergorisrepo-cmyk.github.io/pasukaba/#open)).
+Each [release](../../releases/latest) also has `SHA256SUMS.txt` so you can
+check the file.
 
 ## Why
 
