@@ -5,7 +5,7 @@ edition.workspace = true
 license.workspace = true
 authors.workspace = true
 repository.workspace = true
-description = "Pasukaba: free offline passport and ID photos (desktop app)"
+description = "Idzy: free offline passport and ID photos (desktop app)"
 
 [dependencies]
 eframe = { version = "0.38.0", default-features = false, features = ["default_fonts", "glow", "x11", "wayland", "accesskit"] }
@@ -20,5 +20,5 @@ serde_json = "1.0.157"
 embed-resource = "3.0.12"
 
 [[bin]]
-name = "Pasukaba"
+name = "Idzy"
 path = "src/main.rs"

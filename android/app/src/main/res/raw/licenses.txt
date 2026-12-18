@@ -1,4 +1,4 @@
-Pasukaba - (c) 2026 KoolHippo LLC - Apache License 2.0
+Idzy - (c) 2026 KoolHippo LLC - Apache License 2.0
 Source: https://github.com/cybergorisrepo-cmyk/pasukaba
 
 Third-party software
@@ -6,4 +6,4 @@ Third-party software
 - androidx.exifinterface - Apache License 2.0
 - Fredoka font - SIL Open Font License 1.1
 
-Pasukaba is not affiliated with any government. Photo acceptance is decided by the agency that receives it.
+Idzy is not affiliated with any government. Photo acceptance is decided by the agency that receives it.

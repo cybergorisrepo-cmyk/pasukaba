@@ -1,5 +1,11 @@
 # Changelog
 
+
+## [Unreleased]
+
+### Changed
+- App renamed from Pasukaba to Idzy (display name, store text, docs). App IDs, package names and data file names stay the same so existing installs, saved data and store listings keep working.
+
 ## 0.1.0 (2026-12-15)
 
 First public release, for Windows 10 and 11. Android, Mac and Linux come later.

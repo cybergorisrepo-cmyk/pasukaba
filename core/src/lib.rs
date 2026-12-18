@@ -1,4 +1,4 @@
-//! Pasukaba core: free, offline passport and ID photos.
+//! Idzy core: free, offline passport and ID photos.
 //! Copyright (C) 2026 KoolHippo LLC. Licensed under the Apache License 2.0.
 //!
 //! The flow: load a photo ([`load`]), find the face ([`detect`]), let the

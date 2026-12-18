@@ -51,7 +51,7 @@ pub fn single_image(
     obj(&mut out, &c);
     obj(
         &mut out,
-        format!("<< /Title ({safe_title}) /Producer (Pasukaba by KoolHippo LLC) >>").as_bytes(),
+        format!("<< /Title ({safe_title}) /Producer (Idzy by KoolHippo LLC) >>").as_bytes(),
     );
     let xref = out.len();
     out.extend_from_slice(

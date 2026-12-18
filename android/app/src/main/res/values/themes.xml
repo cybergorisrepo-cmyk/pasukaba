@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.Pasukaba" parent="android:Theme.Material.Light.NoActionBar">
+    <style name="Theme.Idzy" parent="android:Theme.Material.Light.NoActionBar">
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
         <item name="android:windowBackground">@color/paper</item>
     </style>
     <!-- Branded splash (hippo photo icon on soft sky blue) while the app starts. -->
-    <style name="Theme.Pasukaba.Splash" parent="Theme.SplashScreen">
+    <style name="Theme.Idzy.Splash" parent="Theme.SplashScreen">
         <item name="windowSplashScreenBackground">@color/paper</item>
         <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_foreground</item>
-        <item name="postSplashScreenTheme">@style/Theme.Pasukaba</item>
+        <item name="postSplashScreenTheme">@style/Theme.Idzy</item>
     </style>
 </resources>

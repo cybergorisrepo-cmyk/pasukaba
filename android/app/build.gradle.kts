@@ -1,4 +1,4 @@
-// Pasukaba for Android. Copyright (C) 2026 KoolHippo LLC. Apache License 2.0.
+// Idzy for Android. Copyright (C) 2026 KoolHippo LLC. Apache License 2.0.
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)

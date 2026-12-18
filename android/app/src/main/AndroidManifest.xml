@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Pasukaba - Copyright (C) 2026 KoolHippo LLC. Apache License 2.0.
+<!-- Idzy - Copyright (C) 2026 KoolHippo LLC. Apache License 2.0.
      Privacy promise: no INTERNET permission, no CAMERA or storage permission, no ads,
      no analytics, no account. Photos come from the system photo picker or the phone's
      own camera app, are processed on the phone, and are never uploaded. -->
@@ -20,7 +20,7 @@
         android:roundIcon="@mipmap/ic_launcher"
         android:label="@string/app_name"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Pasukaba.Splash"
+        android:theme="@style/Theme.Idzy.Splash"
         tools:targetApi="36">
 
         <activity
@@ -31,7 +31,7 @@
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
-            <!-- "Share to Pasukaba" from the gallery. -->
+            <!-- "Share to Idzy" from the gallery. -->
             <intent-filter>
                 <action android:name="android.intent.action.SEND" />
                 <category android:name="android.intent.category.DEFAULT" />

@@ -1,4 +1,4 @@
-"""Pasukaba app icon: the KoolHippo hippo smiling inside a passport-photo card,
+"""Idzy app icon: the KoolHippo hippo smiling inside a passport-photo card,
 with blue crop corners, a little passport booklet behind it, on a sky-blue tile.
 Original vector artwork made in code (no stock art, no government emblems).
 Copyright (c) 2026 KoolHippo LLC. All rights reserved (the icon art is NOT covered by
@@ -71,11 +71,11 @@ def pasukaba(small=False):
     return svg(b)
 
 
-icons.APPS["pasukaba"] = ("Pasukaba", pasukaba)
+icons.APPS["pasukaba"] = ("Idzy", pasukaba)
 
 if __name__ == "__main__":
     import kh_build_all as kb
-    kb.APPS["pasukaba"] = ("Pasukaba", "passport photo maker", "#2f6fd6", {kb.D, kb.A})
+    kb.APPS["pasukaba"] = ("Idzy", "passport photo maker", "#2f6fd6", {kb.D, kb.A})
     kb.CATS["pasukaba"] = "Graphics;Photography;"
     kb.OUT = sys.argv[1] if len(sys.argv) > 1 else "/tmp/pasukaba-icons"
     kb.build("pasukaba")

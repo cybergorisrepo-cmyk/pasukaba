@@ -1,4 +1,4 @@
-//! The Pasukaba window: pick a document, open a photo, place two dots,
+//! The Idzy window: pick a document, open a photo, place two dots,
 //! save a digital photo or a print sheet.
 
 use crate::i18n::{spec_name, t, Lang, S};
@@ -16,7 +16,7 @@ use std::path::PathBuf;
 use std::sync::mpsc::{channel, Receiver};
 use std::sync::Arc;
 
-/// Pasukaba's own accent: passport blue (Masukaba is amber, each app its own color).
+/// Idzy's own accent: passport blue (Masukaba is amber, each app its own color).
 const BLUE: Color32 = Color32::from_rgb(0x2f, 0x6f, 0xd6);
 const CROWN_C: Color32 = Color32::from_rgb(0x2f, 0x6f, 0xd6);
 const CHIN_C: Color32 = Color32::from_rgb(0x1f, 0x9d, 0x6b);
@@ -155,7 +155,7 @@ impl App {
             applied_dark: None,
             settings,
         };
-        // "Open with Pasukaba" / a photo dropped on the .exe arrives as an argument.
+        // "Open with Idzy" / a photo dropped on the .exe arrives as an argument.
         if let Some(p) = std::env::args_os()
             .skip(1)
             .map(PathBuf::from)
@@ -440,7 +440,7 @@ impl App {
 
     fn open_feedback(&self, like: bool) {
         let subject = format!(
-            "Pasukaba {} feedback: {}",
+            "Idzy {} feedback: {}",
             env!("CARGO_PKG_VERSION"),
             if like {
                 "I like it"
@@ -508,7 +508,7 @@ impl App {
                 ui.add(egui::Image::new(t).fit_to_exact_size(Vec2::splat(40.0)));
             }
             ui.vertical(|ui| {
-                ui.label(RichText::new("Pasukaba").font(brand(26.0)).color(BLUE));
+                ui.label(RichText::new("Idzy").font(brand(26.0)).color(BLUE));
                 ui.label(RichText::new(self.s(S::Tagline)).size(12.5).color(muted()));
             });
             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
@@ -990,7 +990,7 @@ impl App {
                         if let Some(tx) = &self.icon_tex {
                             ui.add(egui::Image::new(tx).fit_to_exact_size(Vec2::splat(72.0)));
                         }
-                        ui.label(RichText::new("Pasukaba").font(brand(26.0)).color(BLUE));
+                        ui.label(RichText::new("Idzy").font(brand(26.0)).color(BLUE));
                         ui.label(format!("v{}", env!("CARGO_PKG_VERSION")));
                     });
                     ui.label(t(lang, S::About_text));
@@ -1092,7 +1092,7 @@ impl eframe::App for App {
                             ui.add(egui::Image::new(t).fit_to_exact_size(Vec2::splat(128.0)));
                         }
                         ui.add_space(12.0);
-                        ui.label(RichText::new("Pasukaba").font(brand(40.0)).color(BLUE));
+                        ui.label(RichText::new("Idzy").font(brand(40.0)).color(BLUE));
                         ui.label(
                             RichText::new(self.s(S::Getting_ready))
                                 .size(16.0)

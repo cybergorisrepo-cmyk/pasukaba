@@ -1,4 +1,4 @@
-// Pasukaba - Copyright (C) 2026 KoolHippo LLC. Apache License 2.0.
+// Idzy - Copyright (C) 2026 KoolHippo LLC. Apache License 2.0.
 package com.koolhippo.pasukaba.ui
 
 import android.app.Application
@@ -156,7 +156,7 @@ class PhotoModel(app: Application) : AndroidViewModel(app) {
     }
 
     companion object {
-        const val TAG = "Pasukaba"
+        const val TAG = "Idzy"
         fun today(): String = SimpleDateFormat("yyyy-MM-dd", Locale.US).format(Date())
     }
 }
