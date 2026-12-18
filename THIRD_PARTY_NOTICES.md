@@ -1,12 +1,12 @@
 # Third-party notices
 
-Pasukaba is Copyright 2026 KoolHippo LLC and licensed under the Apache License 2.0 (see LICENSE).
+Idzy is Copyright 2026 KoolHippo LLC and licensed under the Apache License 2.0 (see LICENSE).
 It is built on the open-source work below. Thank you to all of these authors.
 
 ## Face finder model
 
 - **SeetaFace Engine** frontal face model (`core/assets/seeta_fd_frontal_v1.0.bin`), Copyright (c) 2016, Visual Information Processing and Learning (VIPL) group, Institute of Computing Technology, Chinese Academy of Sciences. BSD 2-Clause license, full text: `core/assets/SEETAFACE-LICENSE.txt`. Used through the `rustface` crate (BSD-2-Clause).
-- The model only finds where a face is in the picture. Pasukaba does not recognise or identify people, and nothing leaves the device.
+- The model only finds where a face is in the picture. Idzy does not recognise or identify people, and nothing leaves the device.
 
 ## Fonts
 
@@ -25,7 +25,7 @@ It is built on the open-source work below. Thank you to all of these authors.
 
 ## Rust crates (Windows, Mac and Linux desktop app and core)
 
-All crates below are used under a permissive license. Where a crate offers a choice, Pasukaba uses it under MIT or Apache-2.0.
+All crates below are used under a permissive license. Where a crate offers a choice, Idzy uses it under MIT or Apache-2.0.
 
 | Crate | License |
 |---|---|

@@ -88,7 +88,7 @@ pub fn sheet(
             page.height(),
             plan.page_w,
             plan.page_h,
-            &format!("Pasukaba {} photos", spec.name),
+            &format!("Idzy {} photos", spec.name),
         ),
     }
 }

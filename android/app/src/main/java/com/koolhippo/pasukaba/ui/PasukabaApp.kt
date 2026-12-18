@@ -1,4 +1,4 @@
-// Pasukaba - Copyright (C) 2026 KoolHippo LLC. Apache License 2.0.
+// Idzy - Copyright (C) 2026 KoolHippo LLC. Apache License 2.0.
 package com.koolhippo.pasukaba.ui
 
 import android.content.ActivityNotFoundException
@@ -229,7 +229,7 @@ private fun TopBar(onSettings: () -> Unit) {
     Row(Modifier.fillMaxWidth().safeDrawingPadding(), verticalAlignment = Alignment.CenterVertically) {
         Image(painterResource(R.mipmap.ic_launcher_foreground), null, Modifier.size(52.dp))
         Column(Modifier.weight(1f)) {
-            Text("Pasukaba", color = Blue, fontSize = 24.sp, fontWeight = FontWeight.Bold)
+            Text("Idzy", color = Blue, fontSize = 24.sp, fontWeight = FontWeight.Bold)
             Text(stringResource(R.string.tagline), style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
@@ -634,7 +634,7 @@ private fun openLink(ctx: Context, url: String) {
 }
 
 private fun feedback(ctx: Context, like: Boolean) {
-    val subject = "Pasukaba ${BuildConfig.VERSION_NAME} (Android) feedback: " + if (like) "I like it" else "Something's wrong"
+    val subject = "Idzy ${BuildConfig.VERSION_NAME} (Android) feedback: " + if (like) "I like it" else "Something's wrong"
     val i = Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:koolhippollc@gmail.com")).apply {
         putExtra(Intent.EXTRA_SUBJECT, subject)
     }

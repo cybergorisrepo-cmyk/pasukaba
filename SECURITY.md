@@ -1,7 +1,7 @@
 # Security
 
 Please report security problems privately to **koolhippollc@gmail.com** with
-the subject "Pasukaba security". We aim to reply within 7 days. Please do not
+the subject "Idzy security". We aim to reply within 7 days. Please do not
 open a public issue for a vulnerability, and never attach photos of real
 people or documents.
 
