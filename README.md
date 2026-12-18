@@ -13,10 +13,10 @@ No subscription · no upload · no watermark · no ads · works offline.
 
 ## Download (Windows)
 
-### **[⬇ Download Idzy for Windows](https://github.com/cybergorisrepo-cmyk/pasukaba/releases/latest/download/Idzy-Windows.exe)**
+### **[⬇ Download Idzy for Windows](https://github.com/cybergorisrepo-cmyk/pasukaba/releases/latest/download/Pasukaba-Windows.exe)**
 
 Free, Windows 10 and 11, one file with nothing to install. Double-click
-**Idzy-Windows.exe**. The first time, Windows may say "Windows protected
+**Pasukaba-Windows.exe**. The first time, Windows may say "Windows protected
 your PC": click **More info**, then **Run anyway**
 ([pictures of each step](https://cybergorisrepo-cmyk.github.io/pasukaba/#open)).
 Each [release](../../releases/latest) also has `SHA256SUMS.txt` so you can
