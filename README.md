@@ -1,22 +1,22 @@
-<p align="center"><img src="docs/img/icon.png" width="112" alt="Pasukaba hippo icon"></p>
+<p align="center"><img src="docs/img/icon.png" width="112" alt="Idzy hippo icon"></p>
 
-# Pasukaba
+# Idzy
 
 **Passport and ID photos at home. Free, forever.**
 
-Pasukaba (パスカバ, "passport hippo") is a free, open-source passport and ID
+Idzy (パスカバ, "passport hippo") is a free, open-source passport and ID
 photo maker for **Windows** (Android, Mac and Linux come later). Take a photo against a
-plain light wall, open it in Pasukaba, and get a correctly sized photo plus a
+plain light wall, open it in Idzy, and get a correctly sized photo plus a
 print sheet for home or any photo counter.
 
 No subscription · no upload · no watermark · no ads · works offline.
 
 ## Download (Windows)
 
-### **[⬇ Download Pasukaba for Windows](https://github.com/cybergorisrepo-cmyk/pasukaba/releases/latest/download/Pasukaba-Windows.exe)**
+### **[⬇ Download Idzy for Windows](https://github.com/cybergorisrepo-cmyk/pasukaba/releases/latest/download/Idzy-Windows.exe)**
 
 Free, Windows 10 and 11, one file with nothing to install. Double-click
-**Pasukaba-Windows.exe**. The first time, Windows may say "Windows protected
+**Idzy-Windows.exe**. The first time, Windows may say "Windows protected
 your PC": click **More info**, then **Run anyway**
 ([pictures of each step](https://cybergorisrepo-cmyk.github.io/pasukaba/#open)).
 Each [release](../../releases/latest) also has `SHA256SUMS.txt` so you can
@@ -27,7 +27,7 @@ check the file.
 Most passport photo apps charge $7.99 to $12.99 **a week**, add watermarks,
 or upload your face to a server. Some "fix" the photo by cutting out the
 background or smoothing skin, which many agencies (including the U.S. State
-Department) do not allow. Pasukaba does the honest part well:
+Department) do not allow. Idzy does the honest part well:
 
 - Finds the face and sizes the head to the official range for you.
 - Never edits your face or background: it only crops, scales and straightens.
@@ -52,7 +52,7 @@ Department) do not allow. Pasukaba does the honest part well:
 | ID 35 × 45 mm, ID 2 × 2 in | | |
 
 Rules change. Always check the official page linked in the app. The agency
-that receives your photo decides whether it is accepted; Pasukaba cannot
+that receives your photo decides whether it is accepted; Idzy cannot
 guarantee acceptance.
 
 ## Using it
@@ -98,12 +98,12 @@ documents.
 
 Apache License 2.0, Copyright 2026 KoolHippo LLC. See [LICENSE](LICENSE),
 [NOTICE](NOTICE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The
-names "KoolHippo" and "Pasukaba" and the hippo artwork are not covered by the
+names "KoolHippo" and "Idzy" and the hippo artwork are not covered by the
 license ([BRAND-NOTICE.md](BRAND-NOTICE.md)).
 
-Pasukaba is not made by, or affiliated with, any government agency.
+Idzy is not made by, or affiliated with, any government agency.
 
-**Disclaimer:** Pasukaba is provided "as is", without warranty of any kind, as
+**Disclaimer:** Idzy is provided "as is", without warranty of any kind, as
 the license explains. It helps you meet published photo size rules, but the
 agency that receives your photo decides whether it is accepted. KoolHippo LLC
 is not responsible for rejected photos, fees or delays. Always check the

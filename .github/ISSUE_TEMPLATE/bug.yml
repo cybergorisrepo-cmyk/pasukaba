@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping make Pasukaba better! Please don't include private info
+        Thanks for helping make Idzy better! Please don't include private info
         (passwords, ID numbers) in screenshots or text, and please don't attach photos of anyone's face or documents.
   - type: textarea
     id: what
@@ -30,11 +30,11 @@ body:
   - type: input
     id: version
     attributes:
-      label: Pasukaba version
+      label: Idzy version
       description: Shown in Settings or About (for example 0.2.0).
   - type: textarea
     id: extra
     attributes:
       label: Screenshot or log (optional)
       description: |
-        Drag a screenshot here. The log file is logs/pasukaba.log in the Pasukaba data folder (see the README's data folder list).
+        Drag a screenshot here. The log file is logs/pasukaba.log in the Idzy data folder (see the README's data folder list).

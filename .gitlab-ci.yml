@@ -1,4 +1,4 @@
-# GitLab CI for Pasukaba: a second CI home (GitHub stays the main repository).
+# GitLab CI for Idzy: a second CI home (GitHub stays the main repository).
 # Runs the same tests as .github/workflows/release.yml (cargo test --release --workspace), on
 # Linux only to fit GitLab Free's 400 compute minutes a month. No secrets are used or needed.
 

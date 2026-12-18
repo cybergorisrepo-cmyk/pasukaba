@@ -1,11 +1,11 @@
 [Desktop Entry]
 Type=Application
-Name=Pasukaba
+Name=Idzy
 Comment=Free passport and ID photos at home, by KoolHippo LLC
-Exec=Pasukaba %f
+Exec=Idzy %f
 Icon=pasukaba
 Terminal=false
 StartupNotify=true
-StartupWMClass=KoolHippo.Pasukaba
+StartupWMClass=KoolHippo.Idzy
 Categories=Graphics;Photography;
 MimeType=image/jpeg;image/png;

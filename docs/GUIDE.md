@@ -1,4 +1,4 @@
-# Pasukaba quick guide
+# Idzy quick guide
 
 ## 1. Take a good photo (1 minute)
 
@@ -17,7 +17,7 @@
 
 1. Pick your document at the top (for example **U.S. passport**).
 2. Click **Open a photo…** or drag a picture onto the window (Ctrl+O).
-3. Pasukaba finds the face. Check the two dots: the **blue dot** goes on the
+3. Idzy finds the face. Check the two dots: the **blue dot** goes on the
    top of the head (hair included), the **green dot** on the bottom of the
    chin. Drag them if they are off.
 4. Read the checklist. Green is good. Yellow means "have a look". Red means
@@ -36,14 +36,14 @@
 
 ## 4. Online forms (digital photo)
 
-Click **Save photo for online forms** (Ctrl+S). Pasukaba keeps the photo inside the
+Click **Save photo for online forms** (Ctrl+S). Idzy keeps the photo inside the
 form's limits (for example the U.S. visa form: 600 to 1200 pixels square,
 240 KB or less) and removes hidden data like GPS location.
 
 ## Good to know
 
-- Pasukaba never changes how you look. Agencies reject edited photos.
-- The photo must be recent (usually taken in the last 6 months). Pasukaba
+- Idzy never changes how you look. Agencies reject edited photos.
+- The photo must be recent (usually taken in the last 6 months). Idzy
   warns you when the picture's date is older.
 - Always check the official rules (link under the photo). The agency decides
   if a photo is accepted.

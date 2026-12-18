@@ -1,4 +1,4 @@
-// Pasukaba - Copyright (C) 2026 KoolHippo LLC. Apache License 2.0.
+// Idzy - Copyright (C) 2026 KoolHippo LLC. Apache License 2.0.
 package com.koolhippo.pasukaba
 
 import android.content.Intent
@@ -34,7 +34,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-/** "Share to Pasukaba" from the gallery. */
+/** "Share to Idzy" from the gallery. */
 private fun Intent.sharedImage(): Uri? {
     if (action != Intent.ACTION_SEND || type?.startsWith("image/") != true) return null
     @Suppress("DEPRECATION")
@@ -50,7 +50,7 @@ private fun installCrashLog(dir: File) {
     val previous = Thread.getDefaultUncaughtExceptionHandler()
     Thread.setDefaultUncaughtExceptionHandler { t, e ->
         runCatching {
-            File(dir, "last-crash.txt").writeText("Pasukaba ${BuildConfig.VERSION_NAME}\n${Log.getStackTraceString(e)}")
+            File(dir, "last-crash.txt").writeText("Idzy ${BuildConfig.VERSION_NAME}\n${Log.getStackTraceString(e)}")
         }
         previous?.uncaughtException(t, e)
     }

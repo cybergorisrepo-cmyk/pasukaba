@@ -4,7 +4,7 @@ Thanks for helping. Issues and pull requests are welcome.
 
 - Keep it simple, offline and private: no network calls, uploads, ads,
   analytics or trackers will be accepted.
-- Pasukaba must never change how a face or background looks (no background
+- Idzy must never change how a face or background looks (no background
   removal, smoothing, filters or red-eye fixes). Many agencies reject edited
   photos. It only crops, scales and straightens.
 - Run `cargo fmt`, `cargo clippy --workspace` and `cargo test --workspace`

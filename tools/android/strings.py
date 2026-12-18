@@ -10,7 +10,7 @@ RES = os.path.join(ROOT, "android", "app", "src", "main", "res")
 DIRS = ["values", "values-es", "values-fr", "values-pt-rBR", "values-de"]
 
 PHONE = {
-    "app_name": ["Pasukaba"] * 5,
+    "app_name": ["Idzy"] * 5,
     "take_photo": ["Take a photo", "Tomar una foto", "Prendre une photo", "Tirar uma foto", "Foto aufnehmen"],
     "choose_photo": ["Choose a photo", "Elegir una foto", "Choisir une photo", "Escolher uma foto", "Foto auswählen"],
     "privacy_phone": ["Your photo never leaves this phone. No account, no upload, no watermark.",
@@ -24,17 +24,17 @@ PHONE = {
     "no_camera": ["No camera app found. Choose a photo instead.", "No hay app de cámara. Elige una foto.",
                   "Aucune appli photo trouvée. Choisissez une photo.", "Nenhum app de câmera. Escolha uma foto.",
                   "Keine Kamera-App gefunden. Bitte ein Foto auswählen."],
-    "language_phone": ["Language: change it in your phone's Settings › Apps › Pasukaba › Language.",
-                       "Idioma: cámbialo en Ajustes › Apps › Pasukaba › Idioma.",
-                       "Langue : à changer dans Paramètres › Applications › Pasukaba › Langue.",
-                       "Idioma: altere em Configurações › Apps › Pasukaba › Idioma.",
-                       "Sprache: in Einstellungen › Apps › Pasukaba › Sprache ändern."],
+    "language_phone": ["Language: change it in your phone's Settings › Apps › Idzy › Language.",
+                       "Idioma: cámbialo en Ajustes › Apps › Idzy › Idioma.",
+                       "Langue : à changer dans Paramètres › Applications › Idzy › Langue.",
+                       "Idioma: altere em Configurações › Apps › Idzy › Idioma.",
+                       "Sprache: in Einstellungen › Apps › Idzy › Sprache ändern."],
     "working": ["Working…", "Procesando…", "Traitement…", "Processando…", "Wird erstellt…"],
-    "crash_note": ["Pasukaba closed unexpectedly last time. Sorry! You can tell us with Send feedback.",
-                   "Pasukaba se cerró inesperadamente la última vez. ¡Lo sentimos! Puedes avisarnos con Enviar comentarios.",
-                   "Pasukaba s'est fermé de façon inattendue. Désolé ! Dites-le-nous via Donner votre avis.",
-                   "O Pasukaba fechou inesperadamente da última vez. Desculpe! Conte pelo Enviar opinião.",
-                   "Pasukaba wurde letztes Mal unerwartet beendet. Entschuldigung! Gerne per Feedback melden."],
+    "crash_note": ["Idzy closed unexpectedly last time. Sorry! You can tell us with Send feedback.",
+                   "Idzy se cerró inesperadamente la última vez. ¡Lo sentimos! Puedes avisarnos con Enviar comentarios.",
+                   "Idzy s'est fermé de façon inattendue. Désolé ! Dites-le-nous via Donner votre avis.",
+                   "O Idzy fechou inesperadamente da última vez. Desculpe! Conte pelo Enviar opinião.",
+                   "Idzy wurde letztes Mal unerwartet beendet. Entschuldigung! Gerne per Feedback melden."],
 }
 
 

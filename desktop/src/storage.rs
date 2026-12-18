@@ -1,6 +1,6 @@
-//! Where Pasukaba keeps its few settings and its log: %APPDATA%\\KoolHippo\\Pasukaba
-//! on Windows (~/Library/Application Support/KoolHippo/Pasukaba on Mac,
-//! ~/.local/share/KoolHippo/Pasukaba on Linux). Photos are never stored here.
+//! Where Idzy keeps its few settings and its log: %APPDATA%\\KoolHippo\\Idzy
+//! on Windows (~/Library/Application Support/KoolHippo/Idzy on Mac,
+//! ~/.local/share/KoolHippo/Idzy on Linux). Photos are never stored here.
 
 use crate::i18n::Lang;
 use serde::{Deserialize, Serialize};
@@ -12,14 +12,14 @@ pub fn data_dir() -> PathBuf {
         return PathBuf::from(h)
             .join("Library/Application Support")
             .join("KoolHippo")
-            .join("Pasukaba");
+            .join("Idzy");
     }
     let base = std::env::var_os("APPDATA")
         .map(PathBuf::from)
         .or_else(|| std::env::var_os("XDG_DATA_HOME").map(PathBuf::from))
         .or_else(|| std::env::var_os("HOME").map(|h| PathBuf::from(h).join(".local/share")))
         .unwrap_or_else(std::env::temp_dir);
-    base.join("KoolHippo").join("Pasukaba")
+    base.join("KoolHippo").join("Idzy")
 }
 
 pub fn log_path() -> PathBuf {
